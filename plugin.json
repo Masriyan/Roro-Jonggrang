@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "roro-jonggrang",
+  "version": "1.0.0",
+  "description": "QA, QC, audit and security review skills that end in an evidence-based release verdict",
+  "author": { "name": "Masriyan", "url": "https://github.com/Masriyan" },
+  "homepage": "https://github.com/Masriyan/Roro-Jonggrang",
+  "repository": "https://github.com/Masriyan/Roro-Jonggrang",
+  "license": "MIT",
+  "keywords": ["qa", "qc", "audit", "security-review", "release", "testing"]
+}
