@@ -1,0 +1,12 @@
+{
+  "name": "roro-jonggrang",
+  "interface": { "displayName": "Roro Jonggrang" },
+  "plugins": [
+    {
+      "name": "roro-jonggrang",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Security"
+    }
+  ]
+}
